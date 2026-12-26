@@ -31,6 +31,6 @@ public class EvoAEMultiblocks {
                     .where('X', Predicates.abilities(PartAbility.MAINTENANCE))
                     .build())
             .sidedWorkableCasingModel(GTCEu.id("block/casings/hpca/computer_casing"), GTCEu.id("block/machines/object_holder"))
-            .langValue("Crafting CPU")
+            .lang("Crafting CPU")
             .register();
 }
